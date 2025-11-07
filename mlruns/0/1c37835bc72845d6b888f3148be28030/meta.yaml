@@ -1,0 +1,14 @@
+artifact_uri: file:///content/mlruns/0/1c37835bc72845d6b888f3148be28030/artifacts
+end_time: 1762479375156
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 1c37835bc72845d6b888f3148be28030
+run_name: KNN_k=7
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762479371870
+status: 3
+tags: []
+user_id: root

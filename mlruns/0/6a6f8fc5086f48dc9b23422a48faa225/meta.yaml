@@ -1,0 +1,14 @@
+artifact_uri: file:///content/mlruns/0/6a6f8fc5086f48dc9b23422a48faa225/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 6a6f8fc5086f48dc9b23422a48faa225
+run_name: amusing-stork-53
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762479389700
+status: 1
+tags: []
+user_id: root
